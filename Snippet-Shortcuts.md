@@ -26,9 +26,11 @@
 | `nuai` | Code snippet for an NUnit Ignore Attribute |
 | `nuat` | Code snippet for an  NUnit Test Attribute |
 | `nuatcs` | Code snippet for an NUnit TestCaseSource Attribute |
-| `numt` | Code snippet for an empty NUnit Test Method |
-| `numtcs` | Code snippet for an empty NUnit Test Method |
-| `nutcs` | Code snippet for an empty NUnit TestCaseSource |
+| `nuatd` | Code snippet for an NUnit TestData Attribute |
+| `numt` | Code snippet for an empty NUnit Test Method with a Test Attribute |
+| `numtcs` | Code snippet for an empty NUnit Test Method with a TestCaseSource Attribute |
+| `numtd` | Code snippet for an empty NUnit Test Method with a TestData Attribute |
+| `nutcs` | Code snippet for an empty NUnit TestCaseSource Method |
 
 ## Region Shortcuts
 | Shortcut| Description |
