@@ -6,6 +6,7 @@
 | `constr` | Code snippet for an constructor |
 | `dw` | Code snippet for Debug.WriteLine |
 | `ev` | Code snippet for an event |
+| `evon` | Code snippet for an OnEvent method |
 | `exarg` | Code snippet for an ArgumentException |
 | `exargnull` | Code snippet for an ArgumentNullException |
 | `exnotimpl` | Code snippet for an NotImplementedException |
