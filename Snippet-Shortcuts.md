@@ -71,10 +71,20 @@
 | `num_TestCaseSource` | Code snippet for an empty NUnit Test Method with a TestCaseSource Attribute |
 | `nu_TestCaseSource` | Code snippet for an empty NUnit TestCaseSource Method |
 
+## NUnit Region Shortcuts
+| Shortcut| Description |
+| --- | --- |
+| `#nunit_region_setup` | Code snippet for #region SetUp |
+| `#nunit_region_setup_teardown` | Code snippet for #region SetUp/TearDown |
+| `#nunit_region_testcasesources` | Code snippet for #region TestCaseSources |
+| `#nunit_region_tests` | Code snippet for #region Tests |
+
 ## Region Shortcuts
 | Shortcut| Description |
 | --- | --- |
+| `#region_constants` | Code snippet for #region Constants |
 | `#region_constructor` | Code snippet for #region Constructor |
+| `#region_delegates` | Code snippet for #region Delegates |
 | `#region_event_handler` | Code snippet for #region Event Handler |
 | `#region_events` | Code snippet for #region Events |
 | `#region_fields` | Code snippet for #region Fields |
@@ -86,5 +96,3 @@
 | `#region_static_fields` | Code snippet for #region Static Fields |
 | `#region_static_methods` | Code snippet for #region Static Methods |
 | `#region_static_properties` | Code snippet for #region Static Properties |
-| `#region_testcasesources` | Code snippet for #region Test Case Sources |
-| `#region_tests` | Code snippet for #region Tests |
